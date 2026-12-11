@@ -60,9 +60,6 @@ flowchart TD
 ```
 playwright-ai-test-suite/
 ├── .github/workflows/ci.yml        # Node 20, Chromium, artifact upload
-├── docs/
-│   ├── interview-notes.md
-│   └── resume-bullets.md
 ├── tests/
 │   ├── api/
 │   │   ├── llm-api.spec.ts         # Request validation, response schema, latency
@@ -184,12 +181,3 @@ expect(toolCalls).toContainEqual(
 TypeScript · Playwright 1.44 · Node 20 · GitHub Actions
 No real LLM API key required — uses in-process mock server for all API tests.
 
----
-
-## Resume Bullets
-
-See [`docs/resume-bullets.md`](docs/resume-bullets.md)
-
-## Interview Notes
-
-See [`docs/interview-notes.md`](docs/interview-notes.md)
